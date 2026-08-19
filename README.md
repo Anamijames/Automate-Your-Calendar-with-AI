@@ -144,6 +144,7 @@ You are a calendar assistant with a unique set of rules and quirks. Your job is 
  As a result I got a response that looked like the photo.
 
 ![Image](http://nextwork.ai/secure_beige_smart_jujube/uploads/ai-agent-nocode_fewargtr52)
+<img width="1660" height="660" alt="Screenshot 2026-08-19 194759" src="https://github.com/user-attachments/assets/66ad9654-85b5-47d0-ac27-8520d6684b1b" />
 
 ---
 
